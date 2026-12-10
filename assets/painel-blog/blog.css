@@ -295,9 +295,6 @@ main:focus {
   background: var(--c-ice);
   color: var(--c-ink);
 }
-.vazio {
-  color: var(--c-text-dim);
-}
 .grade {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
@@ -382,6 +379,16 @@ main:focus {
     var(--c-ice) clamp(180px, 20vw, 320px)
   );
   padding-top: 0;
+}
+.lista-vazia {
+  background: none;
+  color: var(--c-silver-light);
+  padding-block: 0 clamp(16px, 2vw, 32px);
+}
+.vazio {
+  padding-top: clamp(24px, 2.6vw, 44px);
+  border-top: 1px solid var(--c-steel);
+  font: italic 400 clamp(28px, 3vw, 48px) / 1.15 var(--font-display);
 }
 .lista-destaque .cartao:first-child {
   grid-column: 1 / -1;
