@@ -2,3 +2,4 @@ User-Agent: *
 Allow: /
 
 Sitemap: https://oficinadanclassic.com.br/sitemap.xml
+Sitemap: https://oficinadanclassic.com.br/sitemap-blog.xml
