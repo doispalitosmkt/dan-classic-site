@@ -2,5 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://oficinadanclassic.com.br/blog/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://oficinadanclassic.com.br/blog/categoria/avaliacao-pre-compra/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://oficinadanclassic.com.br/blog/categoria/manutencao/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://oficinadanclassic.com.br/blog/categoria/motor-e-cambio/</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://oficinadanclassic.com.br/blog/categoria/placa-preta/</loc>
+    <lastmod>2026-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://oficinadanclassic.com.br/blog/categoria/restauracao/</loc>
+    <lastmod>2026-11-19</lastmod>
+  </url>
+  <url>
+    <loc>https://oficinadanclassic.com.br/blog/avaliacao-pre-compra-carro-classico-importado/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image><image:loc>https://oficinadanclassic.com.br/assets/blog/importadas/pre-compra-b423ab.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://oficinadanclassic.com.br/blog/manutencao-de-carro-importado-revisao/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <image:image><image:loc>https://oficinadanclassic.com.br/assets/blog/importadas/revisao-3e45b5.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://oficinadanclassic.com.br/blog/reparo-de-motor-e-cambio/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <image:image><image:loc>https://oficinadanclassic.com.br/assets/blog/importadas/motor-d68571.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://oficinadanclassic.com.br/blog/restauracao-de-carros-antigos/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <image:image><image:loc>https://oficinadanclassic.com.br/assets/blog/importadas/restauracao-7f3fc1.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://oficinadanclassic.com.br/blog/assessoria-para-placa-preta/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <image:image><image:loc>https://oficinadanclassic.com.br/assets/blog/importadas/placa-preta-8fecb7.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://oficinadanclassic.com.br/blog/funilaria-e-pintura-de-carro-antigo/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <image:image><image:loc>https://oficinadanclassic.com.br/assets/blog/importadas/projetos-c3fac7.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://oficinadanclassic.com.br/blog/lavagem-tecnica-e-detalhamento-automotivo/</loc>
+    <lastmod>2026-10-29</lastmod>
+    <image:image><image:loc>https://oficinadanclassic.com.br/assets/blog/importadas/detalhamento-8393e8.webp</image:loc></image:image>
   </url>
 </urlset>
