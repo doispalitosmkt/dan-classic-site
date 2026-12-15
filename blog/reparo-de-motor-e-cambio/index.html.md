@@ -63,7 +63,7 @@ Veja os [serviços de motor e câmbio](https://oficinadanclassic.com.br/#servico
 ## Contato
 
 - Telefone: (11) 3742-4012
-- E-mail: adm@danclassicoseimportados.com.br
+- E-mail: adm@oficinadanclassic.com.br
 - Fale conosco: https://oficinadanclassic.com.br/#contato
 - Instagram: https://www.instagram.com/oficinadanclassic/
 - Site: https://oficinadanclassic.com.br/
