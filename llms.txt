@@ -1,0 +1,33 @@
+# Oficina DAN Classic
+
+> Oficina multimarcas de carros clássicos, importados e premium em São Paulo, no bairro Ferreira, em atividade desde 2015. Faz manutenção, restauração, avaliação pré-compra e assessoria para placa preta.
+
+## Dados da oficina
+
+- Responsável: Dan Barros
+- Razão social: DARAMATA Serviços Automotivos Especializados Ltda.
+- Endereço: R. Eng. José Valter Seng, 161, Ferreira, São Paulo, SP, 05522-020
+- Telefone: +55 11 3742-4012
+- E-mail: adm@oficinadanclassic.com.br
+- Horário: segunda a sexta, das 8h às 13h e das 14h às 17h30
+- Instagram: https://www.instagram.com/oficinadanclassic/
+
+## Placa preta
+
+A DAN Classic presta assessoria técnica para originalidade e placa preta. A emissão do certificado cabe à entidade certificadora.
+
+## Páginas
+
+- [Página inicial](https://oficinadanclassic.com.br/): serviços, projetos, história e dúvidas frequentes
+- [Oficina](https://oficinadanclassic.com.br/oficina/): serviços, orçamento, peças e como agendar uma visita
+- [Blog](https://oficinadanclassic.com.br/blog/)
+
+## Artigos
+
+- [Avaliação pré-compra de carro clássico ou importado](https://oficinadanclassic.com.br/blog/avaliacao-pre-compra-carro-classico-importado/)
+- [Manutenção e revisão de carro importado](https://oficinadanclassic.com.br/blog/manutencao-de-carro-importado-revisao/)
+- [Reparo de motor e câmbio](https://oficinadanclassic.com.br/blog/reparo-de-motor-e-cambio/)
+- [Restauração de carros antigos](https://oficinadanclassic.com.br/blog/restauracao-de-carros-antigos/)
+- [Assessoria para placa preta](https://oficinadanclassic.com.br/blog/assessoria-para-placa-preta/)
+- [Funilaria e pintura de carro antigo](https://oficinadanclassic.com.br/blog/funilaria-e-pintura-de-carro-antigo/)
+- [Lavagem técnica e detalhamento automotivo](https://oficinadanclassic.com.br/blog/lavagem-tecnica-e-detalhamento-automotivo/)
